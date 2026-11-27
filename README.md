@@ -2,7 +2,7 @@
 
 **Group members:**
 
-- Pankaj Singh Rawat @Pankaj-Singh-Rawat
+- Pankaj Singh Rawat ([@ronakmahlawat](https://github.com/Pankaj-Singh-Rawat))
 - Harsh Sharma
 - Shubh Verma
 - Aditya Kumar
