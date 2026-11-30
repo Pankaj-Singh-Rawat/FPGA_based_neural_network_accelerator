@@ -1,0 +1,16 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../../fpga_verilog_files/argmax_unit.v" \
+"../../../../../pynq_demo_files/demo_core.v" \
+"../../../../../fpga_verilog_files/layer_engine.v" \
+"../../../../../fpga_verilog_files/mac_unit.v" \
+"../../../../../fpga_verilog_files/neuron_unit.v" \
+"../../../../../nn_top_abs_path/nn_top.v" \
+"../../../../../fpga_verilog_files/score_unit.v" \
+"../../../../../pynq_demo_files/tb_demo_core.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

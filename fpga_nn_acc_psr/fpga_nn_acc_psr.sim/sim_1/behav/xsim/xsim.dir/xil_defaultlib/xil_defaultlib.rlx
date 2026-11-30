@@ -1,0 +1,18 @@
+0.7
+2020.1
+May 27 2020
+20:09:33
+C:/Users/Admin/Desktop/fpga_nn_acc_psr/fpga_nn_acc_psr.sim/sim_1/behav/xsim/glbl.v,1590624368,verilog,,,,glbl,,,,,,,,
+C:/Users/Admin/Desktop/fpga_testbenches_mac_argmax/tb_argmax_unit.v,1792726669,verilog,,,,tb_argmax_unit,,,,,,,,
+C:/Users/Admin/Desktop/fpga_testbenches_mac_argmax/tb_mac_unit.v,1792726669,verilog,,,,tb_mac_unit,,,,,,,,
+C:/Users/Admin/Desktop/fpga_verilog_files/argmax_unit.v,1792726315,verilog,,C:/Users/Admin/Desktop/pynq_demo_files/demo_core.v,,argmax_unit,,,,,,,,
+C:/Users/Admin/Desktop/fpga_verilog_files/layer_engine.v,1792726315,verilog,,C:/Users/Admin/Desktop/fpga_verilog_files/mac_unit.v,,layer_engine,,,,,,,,
+C:/Users/Admin/Desktop/fpga_verilog_files/mac_unit.v,1792726315,verilog,,C:/Users/Admin/Desktop/fpga_verilog_files/neuron_unit.v,,mac_unit,,,,,,,,
+C:/Users/Admin/Desktop/fpga_verilog_files/neuron_unit.v,1792726315,verilog,,C:/Users/Admin/Desktop/nn_top_abs_path/nn_top.v,,neuron_unit,,,,,,,,
+C:/Users/Admin/Desktop/fpga_verilog_files/score_unit.v,1792726315,verilog,,C:/Users/Admin/Desktop/pynq_demo_files/tb_demo_core.v,,score_unit,,,,,,,,
+C:/Users/Admin/Desktop/fpga_verilog_files/tb_layer_engine.v,1792727996,verilog,,,,tb_layer_engine,,,,,,,,
+C:/Users/Admin/Desktop/fpga_verilog_files/tb_neuron_unit.v,1792726315,verilog,,,,tb_neuron_unit,,,,,,,,
+C:/Users/Admin/Desktop/fpga_verilog_files/tb_nn_top.v,1792726315,verilog,,,,tb_nn_top,,,,,,,,
+C:/Users/Admin/Desktop/nn_top_abs_path/nn_top.v,1792733942,verilog,,C:/Users/Admin/Desktop/fpga_verilog_files/score_unit.v,,nn_top,,,,,,,,
+C:/Users/Admin/Desktop/pynq_demo_files/demo_core.v,1793694401,verilog,,C:/Users/Admin/Desktop/fpga_verilog_files/layer_engine.v,,demo_core,,,,,,,,
+C:/Users/Admin/Desktop/pynq_demo_files/tb_demo_core.v,1793694401,verilog,,,,tb_demo_core,,,,,,,,

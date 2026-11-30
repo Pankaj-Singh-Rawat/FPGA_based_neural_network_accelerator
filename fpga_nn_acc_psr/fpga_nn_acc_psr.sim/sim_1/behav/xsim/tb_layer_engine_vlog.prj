@@ -1,0 +1,14 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../../fpga_verilog_files/argmax_unit.v" \
+"../../../../../fpga_verilog_files/layer_engine.v" \
+"../../../../../fpga_verilog_files/mac_unit.v" \
+"../../../../../fpga_verilog_files/neuron_unit.v" \
+"../../../../../fpga_verilog_files/score_unit.v" \
+"../../../../../fpga_verilog_files/tb_layer_engine.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

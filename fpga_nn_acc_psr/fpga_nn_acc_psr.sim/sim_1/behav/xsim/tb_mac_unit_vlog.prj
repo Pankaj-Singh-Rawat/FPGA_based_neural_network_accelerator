@@ -1,0 +1,10 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../../fpga_verilog_files/mac_unit.v" \
+"../../../../../fpga_testbenches_mac_argmax/tb_mac_unit.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

@@ -1,0 +1,4 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Admin/Desktop/pynq_demo_files/demo_core.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module demo_core
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Admin/Desktop/pynq_demo_files/tb_demo_core.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_demo_core

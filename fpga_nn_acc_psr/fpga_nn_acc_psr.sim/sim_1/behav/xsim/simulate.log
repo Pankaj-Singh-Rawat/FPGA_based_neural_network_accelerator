@@ -1,0 +1,8 @@
+Vivado Simulator 2020.1
+Time resolution is 1 ps
+slot 0: LEDs show 7 (binary 0111), green LED on
+slot 1: LEDs show 2 (binary 0010), green LED on
+slot 2: LEDs show 0 (binary 0000), green LED on
+slot 3: LEDs show 9 (binary 1001), green LED on
+[PASSED] demo_core: 4 images correct, green/red logic correct
+$finish called at time : 4416755 ns : File "C:/Users/Admin/Desktop/pynq_demo_files/tb_demo_core.v" Line 113

@@ -1,0 +1,72 @@
+Vivado Simulator 2020.1
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2020.1/bin/unwrapped/win64.o/xelab.exe -wto d0c42e59e5544beb89b76c9aabb21cae --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_demo_core_behav xil_defaultlib.tb_demo_core xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+WARNING: [XSIM 43-4099] "C:/Users/Admin/Desktop/pynq_demo_files/demo_core.v" Line 1. Module demo_core(DEBOUNCE=4) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Admin/Desktop/nn_top_abs_path/nn_top.v" Line 1. Module nn_top doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Admin/Desktop/fpga_verilog_files/layer_engine.v" Line 1. Module layer_engine(SHIFT=11,W_FILE="C:/Users/Admin/Desktop/fpga_export/w1.hex",B_FILE="C:/Users/Admin/Desktop/fpga_export/b1.hex") doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Admin/Desktop/fpga_verilog_files/mac_unit.v" Line 1. Module mac_unit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Admin/Desktop/fpga_verilog_files/neuron_unit.v" Line 1. Module neuron_unit(SHIFT=11) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Admin/Desktop/fpga_verilog_files/layer_engine.v" Line 1. Module layer_engine(N_IN=128,N_OUT=64,W_FILE="C:/Users/Admin/Desktop/fpga_export/w2.hex",B_FILE="C:/Users/Admin/Desktop/fpga_export/b2.hex") doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Admin/Desktop/fpga_verilog_files/mac_unit.v" Line 1. Module mac_unit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Admin/Desktop/fpga_verilog_files/neuron_unit.v" Line 1. Module neuron_unit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Admin/Desktop/fpga_verilog_files/layer_engine.v" Line 1. Module layer_engine(N_IN=64,N_OUT=10,SHIFT=0,RAW=1,W_FILE="C:/Users/Admin/Desktop/fpga_export/w3.hex",B_FILE="C:/Users/Admin/Desktop/fpga_export/b3.hex") doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Admin/Desktop/fpga_verilog_files/mac_unit.v" Line 1. Module mac_unit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Admin/Desktop/fpga_verilog_files/score_unit.v" Line 1. Module score_unit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Admin/Desktop/fpga_verilog_files/argmax_unit.v" Line 1. Module argmax_unit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Admin/Desktop/pynq_demo_files/demo_core.v" Line 1. Module demo_core(DEBOUNCE=4,LABELS=16'b0) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Admin/Desktop/nn_top_abs_path/nn_top.v" Line 1. Module nn_top doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Admin/Desktop/fpga_verilog_files/layer_engine.v" Line 1. Module layer_engine(SHIFT=11,W_FILE="C:/Users/Admin/Desktop/fpga_export/w1.hex",B_FILE="C:/Users/Admin/Desktop/fpga_export/b1.hex") doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Admin/Desktop/fpga_verilog_files/mac_unit.v" Line 1. Module mac_unit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Admin/Desktop/fpga_verilog_files/neuron_unit.v" Line 1. Module neuron_unit(SHIFT=11) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Admin/Desktop/fpga_verilog_files/layer_engine.v" Line 1. Module layer_engine(N_IN=128,N_OUT=64,W_FILE="C:/Users/Admin/Desktop/fpga_export/w2.hex",B_FILE="C:/Users/Admin/Desktop/fpga_export/b2.hex") doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Admin/Desktop/fpga_verilog_files/mac_unit.v" Line 1. Module mac_unit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Admin/Desktop/fpga_verilog_files/neuron_unit.v" Line 1. Module neuron_unit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Admin/Desktop/fpga_verilog_files/layer_engine.v" Line 1. Module layer_engine(N_IN=64,N_OUT=10,SHIFT=0,RAW=1,W_FILE="C:/Users/Admin/Desktop/fpga_export/w3.hex",B_FILE="C:/Users/Admin/Desktop/fpga_export/b3.hex") doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Admin/Desktop/fpga_verilog_files/mac_unit.v" Line 1. Module mac_unit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Admin/Desktop/fpga_verilog_files/score_unit.v" Line 1. Module score_unit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Admin/Desktop/fpga_verilog_files/argmax_unit.v" Line 1. Module argmax_unit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Admin/Desktop/pynq_demo_files/demo_core.v" Line 1. Module demo_core(DEBOUNCE=4) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Admin/Desktop/nn_top_abs_path/nn_top.v" Line 1. Module nn_top doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Admin/Desktop/fpga_verilog_files/layer_engine.v" Line 1. Module layer_engine(SHIFT=11,W_FILE="C:/Users/Admin/Desktop/fpga_export/w1.hex",B_FILE="C:/Users/Admin/Desktop/fpga_export/b1.hex") doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Admin/Desktop/fpga_verilog_files/mac_unit.v" Line 1. Module mac_unit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Admin/Desktop/fpga_verilog_files/neuron_unit.v" Line 1. Module neuron_unit(SHIFT=11) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Admin/Desktop/fpga_verilog_files/layer_engine.v" Line 1. Module layer_engine(N_IN=128,N_OUT=64,W_FILE="C:/Users/Admin/Desktop/fpga_export/w2.hex",B_FILE="C:/Users/Admin/Desktop/fpga_export/b2.hex") doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Admin/Desktop/fpga_verilog_files/mac_unit.v" Line 1. Module mac_unit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Admin/Desktop/fpga_verilog_files/neuron_unit.v" Line 1. Module neuron_unit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Admin/Desktop/fpga_verilog_files/layer_engine.v" Line 1. Module layer_engine(N_IN=64,N_OUT=10,SHIFT=0,RAW=1,W_FILE="C:/Users/Admin/Desktop/fpga_export/w3.hex",B_FILE="C:/Users/Admin/Desktop/fpga_export/b3.hex") doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Admin/Desktop/fpga_verilog_files/mac_unit.v" Line 1. Module mac_unit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Admin/Desktop/fpga_verilog_files/score_unit.v" Line 1. Module score_unit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Admin/Desktop/fpga_verilog_files/argmax_unit.v" Line 1. Module argmax_unit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Admin/Desktop/pynq_demo_files/demo_core.v" Line 1. Module demo_core(DEBOUNCE=4,LABELS=16'b0) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Admin/Desktop/nn_top_abs_path/nn_top.v" Line 1. Module nn_top doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Admin/Desktop/fpga_verilog_files/layer_engine.v" Line 1. Module layer_engine(SHIFT=11,W_FILE="C:/Users/Admin/Desktop/fpga_export/w1.hex",B_FILE="C:/Users/Admin/Desktop/fpga_export/b1.hex") doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Admin/Desktop/fpga_verilog_files/mac_unit.v" Line 1. Module mac_unit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Admin/Desktop/fpga_verilog_files/neuron_unit.v" Line 1. Module neuron_unit(SHIFT=11) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Admin/Desktop/fpga_verilog_files/layer_engine.v" Line 1. Module layer_engine(N_IN=128,N_OUT=64,W_FILE="C:/Users/Admin/Desktop/fpga_export/w2.hex",B_FILE="C:/Users/Admin/Desktop/fpga_export/b2.hex") doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Admin/Desktop/fpga_verilog_files/mac_unit.v" Line 1. Module mac_unit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Admin/Desktop/fpga_verilog_files/neuron_unit.v" Line 1. Module neuron_unit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Admin/Desktop/fpga_verilog_files/layer_engine.v" Line 1. Module layer_engine(N_IN=64,N_OUT=10,SHIFT=0,RAW=1,W_FILE="C:/Users/Admin/Desktop/fpga_export/w3.hex",B_FILE="C:/Users/Admin/Desktop/fpga_export/b3.hex") doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Admin/Desktop/fpga_verilog_files/mac_unit.v" Line 1. Module mac_unit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Admin/Desktop/fpga_verilog_files/score_unit.v" Line 1. Module score_unit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Admin/Desktop/fpga_verilog_files/argmax_unit.v" Line 1. Module argmax_unit doesn't have a timescale but at least one module in design has a timescale.
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.mac_unit
+Compiling module xil_defaultlib.neuron_unit(SHIFT=11)
+Compiling module xil_defaultlib.layer_engine(SHIFT=11,W_FILE="C:...
+Compiling module xil_defaultlib.neuron_unit
+Compiling module xil_defaultlib.layer_engine(N_IN=128,N_OUT=64,W...
+Compiling module xil_defaultlib.score_unit
+Compiling module xil_defaultlib.layer_engine(N_IN=64,N_OUT=10,SH...
+Compiling module xil_defaultlib.argmax_unit
+Compiling module xil_defaultlib.nn_top
+Compiling module xil_defaultlib.demo_core(DEBOUNCE=4)
+Compiling module xil_defaultlib.demo_core(DEBOUNCE=4,LABELS=16'b...
+Compiling module xil_defaultlib.tb_demo_core
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_demo_core_behav
